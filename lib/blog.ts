@@ -4715,6 +4715,195 @@ export const articles: Article[] = [
       },
     ],
   },
+  {
+    slug: "application-gestion-stock-sur-mesure",
+    service: "web-app",
+    title: "Application de gestion de stock sur mesure : le guide",
+    description:
+      "Créer une application de gestion de stock et d'inventaire adaptée à votre activité : fonctions utiles, scan, étapes, erreurs à éviter. Guide pour les TPE.",
+    date: "2026-11-30",
+    lastModified: "2026-11-30",
+    category: "Guides",
+    sections: [
+      {
+        paragraphs: [
+          "Vendredi, 16h. Un client attend sa pièce, votre fichier Excel indique qu'il en reste trois, l'étagère est vide. Quelqu'un en a pris une pour un dépannage mardi, une autre est restée dans un camion, et personne ne sait où est passée la troisième. Vous appelez le fournisseur : livraison lundi.",
+          "Une application de gestion de stock sert d'abord à éviter cette scène. Chaque entrée et chaque sortie est notée au moment où elle a lieu, depuis un téléphone, et tout le monde voit le même chiffre. Ce guide vous aide à savoir si vous en avez besoin, si un logiciel du marché suffit, et quoi demander à un développeur si vous partez sur du sur mesure.",
+        ],
+      },
+      {
+        heading: "Quand Excel ne suffit plus pour gérer votre stock",
+        paragraphs: [
+          "Un tableur reste un bon outil tant qu'une seule personne le remplit et que le stock tient dans une pièce. Il devient un problème quand plusieurs personnes prélèvent du matériel, souvent loin de l'ordinateur. Si vous vous reconnaissez dans au moins deux de ces situations, il est temps de passer à autre chose :",
+        ],
+        list: [
+          "Plusieurs versions du fichier circulent, et personne ne sait laquelle est à jour.",
+          "Les sorties sont notées sur un carnet, puis recopiées le soir, quand on y pense.",
+          "Vous rachetez du matériel que vous aviez déjà, parce qu'il était introuvable.",
+          "Vous découvrez les ruptures au moment où le client attend.",
+          "L'inventaire vous bloque une journée entière, et les écarts restent inexpliqués.",
+          "Votre stock est réparti entre plusieurs lieux : boutique, réserve, atelier, véhicules.",
+        ],
+      },
+      {
+        heading: "Les fonctionnalités d'une application de gestion de stock",
+        paragraphs: [
+          "Une bonne application de stock n'est pas celle qui a le plus de boutons. C'est celle que votre équipe utilise vraiment, y compris quand il y a du monde ou que les mains sont sales. Voici ce qui est indispensable, et ce qui peut attendre une deuxième version.",
+        ],
+        table: {
+          head: ["Fonction", "À quoi elle sert", "Priorité"],
+          rows: [
+            ["Fiche article", "Nom, photo, référence, emplacement, fournisseur, unité (pièce, kilo, mètre)", "Dès le départ"],
+            ["Entrées et sorties", "Noter un mouvement en quelques secondes, avec la date et le nom de la personne", "Dès le départ"],
+            ["Historique", "Retrouver qui a pris quoi, et quand", "Dès le départ"],
+            ["Seuils d'alerte", "Être prévenu avant la rupture, pas après", "Dès le départ"],
+            ["Mode inventaire", "Compter rayon par rayon et voir les écarts", "Dès le départ"],
+            ["Scan de codes-barres", "Retrouver un article sans le chercher dans une liste", "Selon le nombre de références"],
+            ["Plusieurs lieux", "Suivre la boutique, la réserve et chaque véhicule séparément", "Selon votre organisation"],
+            ["Commandes fournisseurs", "Préparer la liste à commander à partir des alertes", "Deuxième version"],
+            ["Lots et dates de péremption", "Sortir en premier ce qui périme en premier", "Indispensable en alimentaire"],
+            ["Statistiques", "Repérer ce qui tourne vite et ce qui dort", "Deuxième version"],
+          ],
+        },
+      },
+      {
+        heading: "Trois points à régler avant de démarrer",
+        subsections: [
+          {
+            heading: "Le seuil d'alerte : comment le calculer",
+            paragraphs: [
+              "Un seuil fixé au hasard sonne trop tôt ou trop tard. Le calcul est simple : votre consommation moyenne par jour, multipliée par le délai de livraison du fournisseur en jours, plus une marge de sécurité.",
+              "Exemple : vous utilisez 4 cartouches par jour, votre fournisseur livre en 5 jours, et vous gardez 8 cartouches de marge. Le seuil est de 4 × 5 + 8, soit 28. À 28 cartouches, l'application vous prévient, et vous recevez la commande avant d'entamer la marge.",
+            ],
+          },
+          {
+            heading: "Le scan : téléphone ou lecteur dédié ?",
+            paragraphs: [
+              "L'appareil photo d'un smartphone lit les codes-barres et les QR codes courants, sans matériel supplémentaire. Pour quelques dizaines de scans par jour, c'est suffisant. Si vous en faites des centaines à la suite, dans le froid ou avec des gants, un lecteur dédié est plus rapide et plus solide. Pour les articles sans code-barres, l'application peut générer des étiquettes QR à coller sur les bacs.",
+            ],
+          },
+          {
+            heading: "Le réseau : pensez à la cave et au camion",
+            paragraphs: [
+              "Une réserve en sous-sol ou un chantier isolé, c'est souvent zéro réseau. Si c'est votre cas, dites-le dès le départ : l'application doit enregistrer les mouvements sur le téléphone et les envoyer au retour de la connexion. Cela demande aussi de prévoir ce qui se passe quand deux personnes ont modifié le même article entre-temps. Ajouté après coup, c'est bien plus lourd à réaliser.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Réussir son inventaire avec une application",
+        paragraphs: [
+          "Le Code de commerce (article L123-12) demande aux commerçants de contrôler par inventaire, au moins une fois tous les douze mois, l'existence et la valeur de leur patrimoine, stock compris. Les micro-entreprises ont des obligations comptables allégées : votre comptable vous dira ce qui s'applique à votre cas.",
+          "Mais un inventaire annuel arrive trop tard pour comprendre un écart : en décembre, personne ne se souvient de ce qui s'est passé en mars. Avec une application, vous pouvez compter une petite partie du stock chaque semaine, sans fermer. C'est ce qu'on appelle l'inventaire tournant.",
+        ],
+        callout: {
+          title: "Le test des 20 références",
+          text: "Prenez 20 références au hasard et comptez-les sur place, puis comparez avec votre fichier. Si plus de deux ou trois quantités sont fausses, le problème ne vient pas de l'inventaire annuel mais de la façon dont les mouvements sont notés au quotidien.",
+        },
+        list: [
+          "Découpez votre stock en zones : une étagère, un rayon, un véhicule.",
+          "Classez vos articles : comptez chaque mois ceux qui coûtent cher ou partent vite, et deux fois par an les autres.",
+          "Comptez à l'aveugle : l'application masque la quantité attendue pour que personne ne recopie le chiffre affiché.",
+          "Faites recompter les gros écarts par une autre personne avant de corriger.",
+          "Notez une raison pour chaque correction : casse, vol, erreur de saisie, oubli de sortie. Au bout de trois mois, vous verrez quelle cause revient le plus.",
+        ],
+      },
+      {
+        heading: "Logiciel existant, no-code ou sur mesure : que choisir ?",
+        paragraphs: [
+          "Le sur mesure n'est pas toujours la bonne réponse. Si vous tenez un commerce classique et que votre logiciel de caisse gère déjà le stock, commencez par exploiter cette fonction. Si vous vendez surtout en ligne, le suivi des stocks fait partie d'une boutique : voyez la page [E-commerce](/services/ecommerce).",
+        ],
+        table: {
+          head: ["Solution", "Convient si", "Limite"],
+          rows: [
+            ["Tableur", "Une seule personne, un seul lieu, peu de références", "Pas d'historique fiable, difficile à remplir sur le terrain"],
+            ["Logiciel de stock par abonnement", "Vos besoins sont standards", "Vous adaptez votre façon de travailler à l'outil, l'abonnement ne s'arrête jamais"],
+            ["Outil no-code", "Vous voulez tester une idée ou gérer un petit stock en interne", "Vite limité pour le hors connexion et les règles particulières"],
+            ["Application sur mesure", "Vos règles sont particulières, ou le stock doit dialoguer avec vos devis, vos chantiers ou votre caisse", "Demande un vrai cadrage et un investissement au départ"],
+          ],
+        },
+        callout: {
+          title: "La règle à retenir",
+          text: "Notez les trois choses que votre logiciel actuel ne sait pas faire et le temps que cela vous coûte chaque semaine. Si la liste est vide, gardez votre logiciel. Si ces contournements vous prennent plusieurs heures, le sur mesure mérite un devis. Pour comparer avec un outil sans code, lisez [no-code ou développeur](/blog/no-code-vs-developpeur).",
+        },
+      },
+      {
+        heading: "À quoi ressemble l'application selon votre métier",
+        subsections: [
+          {
+            heading: "Artisan du bâtiment : le stock dans les camions",
+            paragraphs: [
+              "Chaque véhicule est un lieu de stock. Le technicien scanne ce qu'il pose et le rattache au chantier. Le soir, vous voyez ce qu'il faut recharger et ce que chaque chantier a réellement consommé, ce qui évite d'oublier des fournitures sur la facture.",
+            ],
+          },
+          {
+            heading: "Restaurant, boulangerie, traiteur : les dates avant les quantités",
+            paragraphs: [
+              "Savoir combien il en reste ne suffit pas, il faut aussi savoir ce qui périme demain. L'application suit les lots, met en avant ce qu'il faut utiliser en premier et enregistre les pertes. Vous voyez alors quels produits finissent le plus souvent à la poubelle.",
+            ],
+          },
+          {
+            heading: "Commerce : la boutique et la réserve",
+            paragraphs: [
+              "Un vendeur vérifie une taille ou une couleur depuis son téléphone sans quitter le client. Les transferts entre réserve et boutique sont tracés, et les articles qui ne bougent plus depuis trois mois ressortent dans une liste, prêts à être soldés.",
+            ],
+          },
+          {
+            heading: "Atelier et location : le matériel qui sort et qui revient",
+            paragraphs: [
+              "Ici, un article sorti doit revenir. L'application indique qui a emprunté l'outil ou la machine, depuis quand, dans quel état, et relance automatiquement en cas de retard. Le même principe fonctionne pour le matériel d'une association.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Les étapes pour créer votre application de gestion de stock",
+        paragraphs: [
+          "Dans la plupart des cas, une application web installable sur téléphone convient : pas de passage par les stores, un seul outil pour le mobile et l'ordinateur. Ses avantages et ses limites sont expliqués dans le guide [PWA ou application native](/blog/progressive-web-app-vs-application-native). Pour une web app, comptez en général 4 à 8 semaines selon le nombre de rôles et de connexions. Les tarifs de départ sont affichés sur la page [Web app](/services/web-app).",
+        ],
+        table: {
+          head: ["Étape", "Ce qui se passe", "Ce qu'on attend de vous"],
+          rows: [
+            ["1. Observation", "On suit le trajet d'un article, de la livraison à la sortie", "Montrer comment vous faites vraiment, raccourcis compris"],
+            ["2. Cadrage", "Rôles, lieux, règles et liste des fonctions de la première version", "Choisir ce qui peut attendre"],
+            ["3. Maquettes", "Les écrans sont dessinés et validés avant le développement", "Les faire essayer à ceux qui utiliseront l'outil"],
+            ["4. Développement", "L'application est construite, avec des points d'avancement réguliers", "Tester au fur et à mesure"],
+            ["5. Reprise des données", "Votre fichier est nettoyé puis importé", "Supprimer les doublons et les références mortes"],
+            ["6. Essai réel", "Une zone ou une équipe démarre seule, puis les autres suivent", "Remonter ce qui ralentit"],
+          ],
+        },
+      },
+      {
+        heading: "Les erreurs à éviter",
+        list: [
+          "Importer un fichier faux : une application neuve avec des quantités fausses perd la confiance de l'équipe dès la première semaine. Comptez avant de démarrer.",
+          "Tout vouloir tout de suite : lancez les mouvements, les alertes et l'inventaire, puis ajoutez le reste à l'usage.",
+          "Décider sans les utilisateurs : si une sortie prend 30 secondes au lieu de 5, elle ne sera pas notée.",
+          "Permettre de modifier une quantité sans trace : toute correction doit laisser un nom, une date et une raison.",
+          "Donner les mêmes droits à tout le monde : un saisonnier enregistre une sortie, il n'a pas à voir vos prix d'achat.",
+          "Oublier la porte de sortie : vérifiez que vous pourrez exporter toutes vos données et que le code vous appartient.",
+        ],
+      },
+      {
+        heading: "Parlons de votre stock",
+        paragraphs: [
+          "Je suis développeur freelance basé à Brest. Je conçois et développe moi-même des outils sur mesure pour les TPE, artisans et commerçants du Finistère et de toute la France, et je vous dirai franchement si un logiciel existant suffit.",
+          "Décrivez-moi ce que vous stockez, où, et qui y touche, via le [formulaire en bas de page](#contact) : je vous réponds sous 24h avec un devis gratuit. Si votre besoin va au-delà du stock (clients, commandes, documents), le guide de la [plateforme digitale sur mesure](/blog/creer-plateforme-digitale-sur-mesure) vous donnera une vue d'ensemble.",
+        ],
+      },
+      {
+        heading: "FAQ : application de gestion de stock",
+        list: [
+          "Quelle est la différence entre gestion de stock et inventaire ? La gestion de stock suit les entrées et les sorties au quotidien. L'inventaire est le comptage physique qui vérifie que les quantités enregistrées sont justes. Une bonne application fait les deux.",
+          "Peut-on gérer son stock avec un simple téléphone ? Oui. L'appareil photo sert à scanner les codes-barres ou les QR codes, et les mouvements s'enregistrent en quelques secondes. L'ordinateur reste plus confortable pour les statistiques et les commandes.",
+          "Une application de stock peut-elle fonctionner sans internet ? Oui, si c'est prévu dès la conception. Les mouvements sont gardés sur le téléphone, puis envoyés au retour du réseau.",
+          "Peut-on importer un fichier Excel existant ? Oui, à condition de le nettoyer avant : doublons, références abandonnées et quantités fausses. Un comptage juste avant l'import est vivement conseillé.",
+          "Peut-on relier le stock à ses devis, sa caisse ou sa boutique en ligne ? Oui, si l'outil en question permet les échanges de données, ce qu'on vérifie pendant le cadrage. Une vente ou un devis accepté peut alors réserver ou sortir les articles automatiquement.",
+          "Combien de temps faut-il pour créer une application de gestion de stock ? En général 4 à 8 semaines pour une web app, selon le nombre de rôles, de lieux et de connexions avec vos outils.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getArticle(slug: string): Article | undefined {
